@@ -5745,7 +5745,7 @@
       "title": "Песня Красной Шапочки",
       "artist": "к/ф \"Про Красную Шапочку\"",
       "createdAt": "2024-01-23T15:20:54.769385Z",
-      "active": false,
+      "active": true,
       "lastActivation": "2025-01-11T22:19:17.776Z",
       "comment": "",
       "tabs": "",
@@ -6080,7 +6080,7 @@
     },
     {
       "id": 7845512,
-      "title": "День рождения / Третье ноября",
+      "title": "День рождения (Третье ноября)",
       "artist": "Людмила Сенчина",
       "createdAt": "2026-11-18T12:16:20.447005Z",
       "active": true,
@@ -9300,6 +9300,27 @@
       ]
     },
     {
+      "id": 7858167,
+      "title": "Семёновна",
+      "artist": "Эдуард Хиль",
+      "createdAt": "2026-11-29T11:05:39.182754Z",
+      "active": true,
+      "lastActivation": "2026-11-29T11:05:39.187319Z",
+      "comment": "",
+      "tabs": "",
+      "lyrics": "",
+      "minAmount": 0,
+      "chords": "",
+      "capo": "",
+      "bypassRequestLimits": false,
+      "streamerId": 39650,
+      "durationSeconds": null,
+      "attributeNames": [
+        "Ретро",
+        "Потанцевать"
+      ]
+    },
+    {
       "id": 4185081,
       "title": "Ходит песенка по кругу",
       "artist": "Эдуард Хиль / Нина Дорда",
@@ -9630,6 +9651,6 @@
       ]
     }
   ],
-  "total": 460,
-  "_version": 1795004514
+  "total": 461,
+  "_version": 1795950425
 }
