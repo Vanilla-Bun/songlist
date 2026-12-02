@@ -6,7 +6,7 @@ const FILTER_DEFS = {
 	earth:		{ icon: "🌍", label: "На других языках", allow: true, attributes: ["На других языках"] },
 	film:			{ icon: "🎬", label: "Из кинофильмов", allow: true, attributes: ["Из кинофильмов"] },
 	mult:			{ icon: "🧸", label: "Из мультфильмов", allow: true, attributes: ["Из мультфильмов"] },
-	ny:				{ icon: "🎄", label: "Новогодние", allow: false, attributes: ["Новогодние"] },
+	ny:				{ icon: "🎄", label: "Новогодние", allow: true, attributes: ["Новогодние"] },
 	piano:		{ icon: "🎹", label: "Лирические", allow: true, attributes: ["Лирические"] },
 	dance:		{ icon: "💃", label: "Потанцевать", allow: true, attributes: ["Потанцевать"] },
 	rock:			{ icon: "🤘", label: "Рок", allow: true, attributes: ["РОК"] },
