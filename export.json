@@ -69,7 +69,7 @@
       "title": "Happy New Year",
       "artist": "ABBA",
       "createdAt": "2023-12-27T22:06:04.866968Z",
-      "active": false,
+      "active": true,
       "lastActivation": "2025-12-21T12:51:00.881Z",
       "comment": "",
       "tabs": "",
@@ -265,7 +265,7 @@
       "title": "Jingle Bell Rock",
       "artist": "Bobby Helms",
       "createdAt": "2023-12-27T22:06:48.425579Z",
-      "active": false,
+      "active": true,
       "lastActivation": "2025-12-21T12:51:13.595Z",
       "comment": "",
       "tabs": "",
@@ -1547,7 +1547,8 @@
       "durationSeconds": null,
       "attributeNames": [
         "Потанцевать",
-        "\"На других языках\""
+        "\"На других языках\"",
+        "Другие"
       ]
     },
     {
@@ -1969,44 +1970,6 @@
       ]
     },
     {
-      "id": 4200024,
-      "title": "Добрый Новый год",
-      "artist": "Алексей Ольханский",
-      "createdAt": "2023-12-19T16:55:15.492061Z",
-      "active": false,
-      "lastActivation": "2025-12-21T13:10:53.4Z",
-      "comment": "",
-      "tabs": "",
-      "lyrics": "",
-      "minAmount": 0,
-      "chords": "",
-      "capo": "",
-      "bypassRequestLimits": false,
-      "streamerId": 39650,
-      "durationSeconds": null,
-      "attributeNames": [
-        "Новогодние"
-      ]
-    },
-    {
-      "id": 4175011,
-      "title": "Теплоходы",
-      "artist": "Алексей Ольханский",
-      "createdAt": "2023-11-30T20:39:57.538071Z",
-      "active": false,
-      "lastActivation": "2025-01-11T22:25:56.419Z",
-      "comment": "",
-      "tabs": "",
-      "lyrics": "",
-      "minAmount": 0,
-      "chords": "",
-      "capo": "",
-      "bypassRequestLimits": false,
-      "streamerId": 39650,
-      "durationSeconds": null,
-      "attributeNames": []
-    },
-    {
       "id": 4307018,
       "title": "А мы не ангелы, парень",
       "artist": "Алексей Пономарёв",
@@ -2302,7 +2265,8 @@
       "streamerId": 39650,
       "durationSeconds": null,
       "attributeNames": [
-        "Ретро"
+        "Ретро",
+        "Потанцевать"
       ]
     },
     {
@@ -2519,7 +2483,7 @@
       "title": "Новогодние игрушки",
       "artist": "Аркадий Хоралов",
       "createdAt": "2023-12-25T20:38:01.39818Z",
-      "active": false,
+      "active": true,
       "lastActivation": "2025-12-21T12:54:16.522Z",
       "comment": "",
       "tabs": "",
@@ -2827,7 +2791,7 @@
       "title": "Новогодняя песня",
       "artist": "Блестящие",
       "createdAt": "2023-12-25T20:43:15.266658Z",
-      "active": false,
+      "active": true,
       "lastActivation": "2025-12-21T12:53:28.695Z",
       "comment": "",
       "tabs": "",
@@ -3235,7 +3199,7 @@
       "title": "Новогодняя",
       "artist": "Верка Сердючка",
       "createdAt": "2023-12-25T20:45:33.889878Z",
-      "active": false,
+      "active": true,
       "lastActivation": "2025-12-21T12:54:42.683Z",
       "comment": "",
       "tabs": "",
@@ -3892,7 +3856,7 @@
       "title": "В лесу родилась ёлочка",
       "artist": "Детские песни",
       "createdAt": "2023-12-21T11:15:22.198644Z",
-      "active": false,
+      "active": true,
       "lastActivation": "2025-12-21T12:53:36.37Z",
       "comment": "",
       "tabs": "",
@@ -3912,7 +3876,7 @@
       "title": "Зимняя сказка",
       "artist": "Детские песни",
       "createdAt": "2023-12-25T21:06:21.49895Z",
-      "active": false,
+      "active": true,
       "lastActivation": "2023-12-25T21:06:21.491Z",
       "comment": "Ирина Богушевская, Андрей Усачев, Александр Пинегин",
       "tabs": "",
@@ -3933,7 +3897,7 @@
       "title": "Маленькой ёлочке холодно зимой",
       "artist": "Детские песни",
       "createdAt": "2023-12-21T11:16:48.528924Z",
-      "active": false,
+      "active": true,
       "lastActivation": "2025-12-21T12:54:01.887Z",
       "comment": "",
       "tabs": "",
@@ -3994,7 +3958,7 @@
       "title": "Новогодняя",
       "artist": "Детский хор \"Великан\" и Иванушки Int.",
       "createdAt": "2023-12-25T20:59:41.299431Z",
-      "active": false,
+      "active": true,
       "lastActivation": "2025-12-21T12:56:38.321Z",
       "comment": "",
       "tabs": "",
@@ -4035,7 +3999,7 @@
       "title": "Новогодняя",
       "artist": "Дискотека Авария",
       "createdAt": "2023-12-25T21:03:37.764924Z",
-      "active": false,
+      "active": true,
       "lastActivation": "2025-12-21T12:53:44.601Z",
       "comment": "",
       "tabs": "",
@@ -5788,7 +5752,7 @@
       "title": "Снежинка",
       "artist": "к/ф \"Чародеи\"",
       "createdAt": "2023-12-02T09:43:02.219961Z",
-      "active": false,
+      "active": true,
       "lastActivation": "2026-03-05T11:13:31.203Z",
       "comment": "",
       "tabs": "",
@@ -6871,7 +6835,7 @@
       "title": "Кабы не было зимы",
       "artist": "м/ф \"Каникулы в Простоквашино\"",
       "createdAt": "2023-11-30T20:17:25.081006Z",
-      "active": false,
+      "active": true,
       "lastActivation": "2025-12-21T13:10:22.14Z",
       "comment": "",
       "tabs": "",
@@ -6995,7 +6959,7 @@
       "title": "Расскажи, Снегурочка, где была?",
       "artist": "м/ф \"Ну, погоди\"",
       "createdAt": "2023-11-30T20:36:01.649871Z",
-      "active": false,
+      "active": true,
       "lastActivation": "2025-12-21T13:10:26.73Z",
       "comment": "",
       "tabs": "",
@@ -7037,7 +7001,7 @@
       "title": "Новогодняя колыбельная",
       "artist": "м/ф \"Смешарики\"",
       "createdAt": "2023-11-30T20:35:35.60254Z",
-      "active": false,
+      "active": true,
       "lastActivation": "2025-12-21T13:11:18.405Z",
       "comment": "",
       "tabs": "",
@@ -7204,7 +7168,7 @@
       "title": "Новый год",
       "artist": "Надежда Гуськова",
       "createdAt": "2023-11-30T20:04:53.286872Z",
-      "active": false,
+      "active": true,
       "lastActivation": "2025-12-21T13:11:14.993Z",
       "comment": "",
       "tabs": "",
@@ -9651,6 +9615,6 @@
       ]
     }
   ],
-  "total": 461,
-  "_version": 1795950425
+  "total": 459,
+  "_version": 1796219412
 }
